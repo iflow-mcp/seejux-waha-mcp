@@ -1,9 +1,12 @@
 {
-  "name": "waha-mcp-server",
+  "name": "@iflow-mcp/seejux-waha-mcp",
   "version": "1.0.0",
   "description": "Model Context Protocol server for WAHA WhatsApp HTTP API",
   "type": "module",
   "main": "dist/index.js",
+  "bin": {
+    "iflow-mcp-seejux-waha-mcp": "dist/index.js"
+  },
   "scripts": {
     "build": "tsc",
     "dev": "tsx watch src/index.ts",
